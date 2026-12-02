@@ -4,6 +4,8 @@ An independent case study of how Kenya bars health facilities from its national 
 
 **Main finding:** adjusted for the number of contracted facilities, Mandera County's suspension rate was about 4.6 times the national rate (3.8 vs 0.8 per 100 facilities), while Nairobi's high raw count mostly reflected its size.
 
+**Interactive chart:** [SHA suspensions per 100 contracted facilities, by county (Tableau Public)](https://public.tableau.com/views/KenyaSHASuspensionRates/SHAsuspensionsper100contractedfacilitiesbycountyAug2025)
+
 ## Data
 
 | File | What it holds | Source |
